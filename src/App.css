@@ -1,0 +1,12 @@
+/* 你现有的 App.css 或 main.css 应该被这个替换 */
+/* 这是 Tailwind CSS 的基础指令 */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 我们可以添加一些全局基础样式 */
+@layer base {
+  body {
+    @apply bg-neutral-900 text-white font-sans antialiased select-none cursor-default;
+  }
+}
